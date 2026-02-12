@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MRY CODE — Les Coding Terjangkau</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="site-header">
+      <nav class="nav">
+        <div class="brand">MRY <span>CODE</span></div>
+        <ul class="nav-links">
+          <li><a href="#features">Fitur</a></li>
+          <li><a href="#programs">Program</a></li>
+          <li><a href="#why">Kenapa</a></li>
+          <li><a href="#cta">Daftar</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">MRY CODE</h1>
+          <p class="hero-sub">Les coding terjangkau, modern, dan mudah dipahami untuk semua kalangan. Mulai dari dasar hingga proyek nyata.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#programs">Mulai Belajar Coding</a>
+            <a class="btn ghost" href="#features">Lihat Fitur</a>
+          </div>
+        </div>
+        <div id="three-canvas" class="canvas-container" aria-hidden="true"></div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container">
+          <h2 class="section-title">Kenapa MRY CODE?</h2>
+          <div class="feature-grid">
+            <article class="feature-card" data-tilt>
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M10 18l22 14L54 18" stroke="currentColor" stroke-width="4" fill="none"/></svg>
+              </div>
+              <h3>Harga Terjangkau</h3>
+              <p>Kursus dengan harga bersahabat dan paket untuk pelajar serta pemula.</p>
+            </article>
+            <article class="feature-card" data-tilt>
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="12" width="44" height="40" rx="4" stroke="currentColor" stroke-width="3" fill="none"/><path d="M18 26h28M18 34h20" stroke="currentColor" stroke-width="2"/></svg>
+              </div>
+              <h3>Mentor Berpengalaman</h3>
+              <p>Instruktur praktisi yang mendampingi dengan pendekatan step-by-step.</p>
+            </article>
+            <article class="feature-card" data-tilt>
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M16 18h32v28H16z" fill="none" stroke="currentColor" stroke-width="3"/><text x="20" y="34" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">{ }</text></svg>
+              </div>
+              <h3>Materi Step-by-Step</h3>
+              <p>Struktur modul yang mudah diikuti, langsung praktik dengan mini-project.</p>
+            </article>
+            <article class="feature-card" data-tilt>
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M8 40h48M12 28h40M16 20h32" stroke="currentColor" stroke-width="3" fill="none"/></svg>
+              </div>
+              <h3>Fleksibel Online</h3>
+              <p>Kelas online dengan jadwal fleksibel dan rekaman untuk revisi.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="programs" class="programs">
+        <div class="container">
+          <h2 class="section-title">Program & Bahasa</h2>
+          <div class="program-row">
+            <div class="program-canvas" id="product-canvas" aria-hidden="true"></div>
+            <div class="program-list">
+              <p>Kami mengajarkan dasar hingga praktik nyata dalam:</p>
+              <div class="badges">
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Node.js</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="preview" class="preview">
+        <div class="container">
+          <h2 class="section-title">Product Preview</h2>
+          <div class="preview-row">
+            <div class="preview-description">
+              <p>Explore a 3D mockup. Rotate, zoom and interact with the model as you scroll.</p>
+            </div>
+            <div class="preview-canvas" id="product-canvas" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="why" class="why">
+        <div class="container">
+          <h2 class="section-title">Why Choose Us</h2>
+          <div class="why-grid">
+            <div class="stats">
+              <div class="stat"><div class="stat-value" data-target="120">0</div><div class="stat-label">Projects</div></div>
+              <div class="stat"><div class="stat-value" data-target="98">0</div><div class="stat-label">Satisfaction %</div></div>
+              <div class="stat"><div class="stat-value" data-target="24">0</div><div class="stat-label">Awards</div></div>
+            </div>
+            <div class="why-illustration">
+              <div id="support-canvas" class="support-canvas" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cta" class="cta">
+        <div class="cta-bg" id="cta-bg"></div>
+        <div class="container cta-inner">
+          <h2>Ready to level up?</h2>
+          <p>Start your immersive experience today — built for conversion and wow.</p>
+          <a class="btn primary large" href="#" role="button">Start Free Trial</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> NextGen 3D — All rights reserved.</div>
+    </footer>
+  </div>
+
+  <!-- External libs -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.154.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.154.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
